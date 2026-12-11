@@ -1,0 +1,63 @@
+/* Light grey window background */
+.root {
+    -fx-background-color: #e8e8e8;
+    -fx-font-size: 13px;
+}
+
+.title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #263238;
+}
+
+.section {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+/* Green buttons */
+.button {
+    -fx-background-color: #2e7d32;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 4;
+    -fx-padding: 6 18 6 18;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #388e3c;
+}
+
+.button:pressed {
+    -fx-background-color: #1b5e20;
+}
+
+.button:disabled {
+    -fx-opacity: 0.5;
+}
+
+/* Red text for error messages */
+.error-text {
+    -fx-text-fill: #d32f2f;
+    -fx-font-weight: bold;
+}
+
+.success-text {
+    -fx-text-fill: #2e7d32;
+    -fx-font-weight: bold;
+}
+
+/* A field that failed validation gets a red border. */
+.invalid {
+    -fx-border-color: #d32f2f;
+    -fx-border-width: 2;
+    -fx-border-radius: 3;
+}
+
+/* Status label at the bottom */
+.statusbar {
+    -fx-background-color: #d5d5d5;
+    -fx-padding: 8 20 8 20;
+    -fx-min-height: 34;
+}
